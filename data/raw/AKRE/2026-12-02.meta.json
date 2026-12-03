@@ -1,0 +1,14 @@
+{
+ "fund": "AKRE",
+ "as_of": "2026-12-02",
+ "fetched_at": "2026-12-03T09:13:27+00:00",
+ "source_url": "https://akre.filepoint.live/assets/data/FilepointAkre.40B4.B4_ETF_Holdings.csv",
+ "content_type": "application/octet-stream",
+ "sha256": "cb4a099db32dcb41ad7ab360f4bf90509a36f1c4a2db729ee31a7ba5302f59f7",
+ "bytes": 3051,
+ "n_holdings": 21,
+ "total_market_value": 4785558085.38,
+ "n_rows": 21,
+ "net_assets": 4785666993.61,
+ "shares_outstanding": 80610075.0
+}
