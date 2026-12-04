@@ -1,5 +1,7 @@
 {
- "failed": {},
+ "failed": {
+  "EUR": "2026-12-04"
+ },
  "sources": {
   "ACN": "yahoo",
   "AJG": "yahoo",
