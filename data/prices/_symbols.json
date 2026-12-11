@@ -1,14 +1,16 @@
 {
  "failed": {
-  "EUR": "2026-12-10"
+  "EUR": "2026-12-11"
  },
  "sources": {
   "ACN": "yahoo",
   "AJG": "yahoo",
+  "AMAT": "yahoo",
   "AMZN": "yahoo",
   "ANT": "yahoo",
   "ASML": "yahoo",
   "BRK-A": "yahoo",
+  "BRK-B": "yahoo",
   "CACC": "yahoo",
   "CCC": "yahoo",
   "CHTR": "yahoo",
@@ -23,6 +25,7 @@
   "GOOGL": "yahoo",
   "HUM": "yahoo",
   "INTU": "yahoo",
+  "LRCX": "yahoo",
   "LSEGY": "yahoo",
   "MA": "yahoo",
   "MDLN": "yahoo",
