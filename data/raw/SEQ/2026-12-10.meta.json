@@ -1,0 +1,12 @@
+{
+ "fund": "SEQ",
+ "as_of": "2026-12-10",
+ "fetched_at": "2026-12-12T00:39:21+00:00",
+ "source_url": "https://filepoint.live/sequoia/get_holdings_file.php",
+ "content_type": "text/csv",
+ "sha256": "f94100fce194bb990079aa4d11e34c949887123ebe39613fe2a0aa71ddd0c64f",
+ "bytes": 4391,
+ "n_holdings": 37,
+ "total_market_value": 6514925346.78,
+ "n_rows": 37
+}
