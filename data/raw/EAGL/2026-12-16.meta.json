@@ -1,0 +1,15 @@
+{
+ "fund": "EAGL",
+ "as_of": "2026-12-16",
+ "fetched_at": "2026-12-17T14:29:19+00:00",
+ "source_url": "https://emward-middleware-fea5fd912200.herokuapp.com/daily-holdings",
+ "content_type": "application/json; charset=utf-8",
+ "sha256": "c27b6648a1e67a5d45ea578600f9f23dfb0dc1580f2a0ac9babbcab372bf88a9",
+ "bytes": 14089,
+ "n_holdings": 31,
+ "total_market_value": 4940918912.924493,
+ "n_rows": 31,
+ "net_assets": 4734673495.72,
+ "shares_outstanding": 139493490.0,
+ "nav": 33.9424792
+}
