@@ -1,6 +1,6 @@
 {
  "failed": {
-  "EUR": "2026-12-22"
+  "EUR": "2026-12-23"
  },
  "sources": {
   "ACN": "yahoo",
@@ -35,6 +35,7 @@
   "MSFT": "yahoo",
   "ROP": "yahoo",
   "SAP": "yahoo",
+  "SAP.DE": "yahoo",
   "TDG": "yahoo",
   "TECH": "yahoo",
   "TSM": "yahoo",
