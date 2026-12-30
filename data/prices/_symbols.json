@@ -1,6 +1,6 @@
 {
  "failed": {
-  "EUR": "2026-12-29"
+  "EUR": "2026-12-30"
  },
  "sources": {
   "ACN": "yahoo",
@@ -29,6 +29,7 @@
   "LRCX": "yahoo",
   "LSEGY": "yahoo",
   "MA": "yahoo",
+  "MCO": "yahoo",
   "MDLN": "yahoo",
   "MELI": "yahoo",
   "META": "yahoo",
